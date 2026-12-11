@@ -4,3 +4,11 @@
 .logo-image img{display:block;width:166px;height:78px;object-fit:contain;object-position:left center}
 .footer .logo-image{background:#fff;border-radius:10px;padding:2px 9px;width:max-content}
 @media(max-width:680px){.logo-image img{width:132px;height:64px}}
+
+.social-links{display:flex;align-items:center;justify-content:center;gap:14px;padding:0 5.5% 72px;background:#f7f9fc}
+.social-title{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#8292a6;margin-right:8px}
+.social-icon{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #e1e9f1;box-shadow:0 6px 18px #0b2a500d;transition:transform .25s,box-shadow .25s}
+.social-icon svg{width:21px;height:21px;fill:currentColor}
+.social-icon:hover{transform:translateY(-5px);box-shadow:0 12px 24px #0b2a501a}
+.whatsapp-social{color:#18b96b}.facebook-social{color:#1877f2}.gmail-social{color:#d94b3d}
+@media(max-width:680px){.social-links{padding:0 6% 55px;gap:11px}.social-title{font-size:8px;margin-right:2px}.social-icon{width:42px;height:42px}}
