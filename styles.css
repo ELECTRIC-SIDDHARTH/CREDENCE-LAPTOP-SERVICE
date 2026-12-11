@@ -33,3 +33,12 @@
 .map-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}
 .map-open{position:absolute;right:14px;bottom:14px;padding:10px 14px;border-radius:30px;background:rgba(5,40,75,.88);color:#fff;font-size:9px;font-weight:800;letter-spacing:1.3px;box-shadow:0 5px 15px #06234230}
 @media(max-width:680px){.service-photo{height:190px;margin:-27px -27px 22px}.location-box{grid-template-columns:1fr;gap:25px}.location-map{min-height:230px}}
+
+/* Premium gaming and product catalogue cards */
+.service-photo{height:205px!important;position:relative!important;background:linear-gradient(135deg,#071a35,#0a4774)!important}
+.service-photo img{object-fit:cover!important;object-position:center!important}
+.photo-tag{position:absolute;left:13px;bottom:13px;padding:7px 10px;border:1px solid #a8e7ff66;border-radius:6px;background:#061a32c9;color:#d8f5ff;font-size:8px;font-weight:800;letter-spacing:1.5px;backdrop-filter:blur(10px);z-index:2}
+.product-grid .service-card{padding-bottom:25px}
+.product-grid .service-card h3{font-size:19px}
+.product-grid .service-card ul{min-height:132px}
+@media(max-width:680px){.service-photo{height:210px!important}}
