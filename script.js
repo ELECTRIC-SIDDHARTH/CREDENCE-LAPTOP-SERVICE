@@ -104,3 +104,44 @@ document.querySelectorAll('[data-sales-tab]').forEach(tab=>{
 // Keep date picker from offering past dates.
 (()=>{const date=document.querySelector('input[name="preferred-date"]');if(date){const now=new Date(),local=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=local;}})();
 
+
+// Device problem selector: prepares a WhatsApp enquiry without claiming a diagnosis.
+(()=>{
+ const device=document.getElementById('problem-device'),problem=document.getElementById('problem-type'),button=document.getElementById('problem-enquire'),feedback=document.getElementById('problem-feedback');
+ button?.addEventListener('click',()=>{
+  if(!device.value||!problem.value){feedback.textContent='Please choose both a device and an issue first.';return;}
+  const message=`Hello Credence, I need help with my ${device.value}. Issue: ${problem.value}. Please advise on the next steps.`;
+  window.open('https://wa.me/919080176192?text='+encodeURIComponent(message),'_blank','noopener');
+  feedback.textContent='Your enquiry has been prepared in WhatsApp. Please review and send it.';
+ });
+})();
+
+// Request reference: generated in the browser and included with the Netlify form submission.
+(()=>{
+ const form=document.querySelector('form[name="service-booking"]');
+ const refField=document.getElementById('service-reference-field');
+ const refOutput=document.getElementById('booking-reference');
+ if(!form||!refField)return;
+ const generate=()=>{
+  if(refField.value)return refField.value;
+  const d=new Date(),date=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('');
+  const id='CLS-'+date+'-'+Math.floor(1000+Math.random()*9000);
+  refField.value=id;
+  if(refOutput)refOutput.textContent='Your request reference: '+id+' — please keep this ID and quote it when contacting Credence.';
+  return id;
+ };
+ form.addEventListener('submit',generate);
+ form.addEventListener('change',()=>{if(refField.value&&refOutput)refOutput.textContent='Your request reference: '+refField.value+' — please keep this ID and quote it when contacting Credence.';});
+})();
+
+// Tracking panel prepares a WhatsApp follow-up; it does not query a live repair database.
+(()=>{
+ const input=document.getElementById('tracking-id'),button=document.getElementById('tracking-check'),note=document.getElementById('tracking-note');
+ button?.addEventListener('click',()=>{
+  const id=input?.value.trim();
+  if(!id){note.textContent='Enter the reference ID from your service request first.';return;}
+  const message='Hello Credence, could you please share an update for my service request? Reference ID: '+id;
+  window.open('https://wa.me/919080176192?text='+encodeURIComponent(message),'_blank','noopener');
+  note.textContent='Your update request is ready in WhatsApp. Please send it to the Credence team.';
+ });
+})();
