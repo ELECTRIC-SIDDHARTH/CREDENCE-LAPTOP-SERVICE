@@ -42,3 +42,17 @@
 .product-grid .service-card h3{font-size:19px}
 .product-grid .service-card ul{min-height:132px}
 @media(max-width:680px){.service-photo{height:210px!important}}
+
+/* Product photo refinements */
+.mobile-photo{background:radial-gradient(circle at 50% 45%,#19365a,#07172d 75%)!important}
+.mobile-photo img{object-fit:contain!important;object-position:center!important;padding:10px 18px; transform:scale(.9)}
+.service-card:hover .mobile-photo img{transform:scale(.96)}
+.camera-carousel{background:#07172d!important}
+.camera-slides{position:absolute;inset:0}
+.camera-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;padding:8px 28px;opacity:0;transition:opacity .35s ease;transform:none!important}
+.camera-slide.active{opacity:1}
+.camera-prev,.camera-next{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:32px;height:32px;border:1px solid #ffffff70;border-radius:50%;background:#071a35c9;color:#fff;font-size:23px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.camera-prev{left:9px}.camera-next{right:9px}
+.camera-dots{position:absolute;z-index:4;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:7px}
+.camera-dots button{width:7px;height:7px;border:0;border-radius:50%;padding:0;background:#ffffff80;cursor:pointer}
+.camera-dots button.active{background:#fff;box-shadow:0 0 0 3px #ffffff35}
