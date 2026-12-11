@@ -3,137 +3,111 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071326">
+  <meta name="theme-color" content="#070d1c">
   <meta name="description" content="Credence Laptop Service provides laptop, desktop, mobile, CCTV, printer and IT component services in Pallavaram, Chennai.">
-  <title>Credence | Expert Solutions for Today's Technology</title>
-  <link rel="icon" type="image/jpeg" href="assets/credence-logo.jpg">
+  <title>CREDENCE — Expert Solutions for Today's Technology</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">
-    <span class="status-dot"></span>
-    Reliable technology support in Pallavaram, Chennai
-  </div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="announcement"><span class="live-dot"></span> TECHNOLOGY SUPPORT · PALLAVARAM, CHENNAI <span class="announcement-line"></span> HERE TO HELP YOU MOVE FORWARD</div>
 
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Credence home">
-      <img src="assets/credence-logo.jpg" alt="Credence logo">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M45 14H27L12 32l15 18h18L30 32z"/><path d="M35 23h-7L19 32l9 9h7l-9-9z"/></svg></span>
+      <span class="brand-word">CREDENCE<small>TECHNOLOGY SERVICES</small></span>
     </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#why-us">Why Credence</a>
-      <a href="#contact" class="nav-cta">Contact us <span>↗</span></a>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Why Credence</a>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
+      <canvas id="starfield" aria-hidden="true"></canvas>
       <div class="hero-grid"></div>
       <div class="hero-content">
-        <div class="eyebrow"><span class="eyebrow-line"></span> TECHNOLOGY, MADE RELIABLE</div>
-        <h1>Expert solutions.<br><span>Technology that works.</span></h1>
-        <p class="hero-copy">From everyday device repairs to dependable IT support, Credence helps keep your technology running smoothly.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#contact">Request a service <span>↗</span></a>
-          <a class="button button-quiet" href="#services">Explore services <span>↓</span></a>
+        <div class="eyebrow reveal"><span></span> TECHNOLOGY, MADE RELIABLE</div>
+        <h1 class="reveal delay-1">Your tech.<br><em>Back in motion.</em></h1>
+        <p class="hero-copy reveal delay-2">From everyday device repairs to dependable IT support, we help keep the technology you rely on working smoothly.</p>
+        <div class="hero-actions reveal delay-3">
+          <a class="button button-primary" href="#contact">Request a service <b>↗</b></a>
+          <a class="button button-ghost" href="#services">Explore services <b>↓</b></a>
         </div>
-        <div class="hero-proof">
-          <div class="proof-mark">C</div>
-          <div><strong>Credence Laptop Service</strong><small>Expert solutions for today's technology.</small></div>
-        </div>
+        <div class="hero-meta reveal delay-3"><span class="meta-icon">C</span><div><strong>Credence Laptop Service</strong><small>Expert solutions for today's technology.</small></div></div>
       </div>
-      <div class="hero-visual" aria-label="Credence brand emblem">
-        <div class="visual-orbit orbit-one"></div>
-        <div class="visual-orbit orbit-two"></div>
-        <div class="visual-glow"></div>
-        <img src="assets/credence-logo.jpg" alt="Credence brand emblem and wordmark">
-        <div class="visual-caption"><span></span> CREDENCE / TECHNOLOGY SERVICES</div>
+
+      <div class="hero-art reveal delay-2" aria-label="Abstract Credence technology emblem">
+        <div class="art-halo"></div><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-ring ring-c"></div>
+        <div class="art-core"><svg viewBox="0 0 240 240" role="img" aria-label="Abstract C emblem"><defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fdff"/><stop offset=".45" stop-color="#74d8ff"/><stop offset="1" stop-color="#3974ff"/></linearGradient></defs><path d="M169 46H103L45 120l58 74h66l-59-74z" fill="none" stroke="url(#metal)" stroke-width="12" stroke-linejoin="round"/><path d="M145 78h-31l-34 42 34 42h31l-34-42z" fill="none" stroke="#c5f4ff" stroke-width="6" opacity=".8"/></svg></div>
+        <div class="art-orbit-dot dot-one"></div><div class="art-orbit-dot dot-two"></div><div class="art-orbit-dot dot-three"></div>
+        <div class="art-label"><span></span> BUILT AROUND YOUR TECHNOLOGY</div>
       </div>
-      <div class="hero-bottom"><span>01 — BUILT AROUND YOUR TECHNOLOGY</span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="hero-footer"><span>01 — CREDENCE / TECHNOLOGY SERVICES</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
     </section>
 
     <section class="intro section-pad" id="about">
-      <div class="section-kicker">01 / ABOUT CREDENCE</div>
+      <div class="section-kicker reveal">01 / ABOUT CREDENCE</div>
       <div class="intro-layout">
-        <h2>Technology should<br>work <em>for you.</em></h2>
-        <div class="intro-text">
-          <p>At Credence, we make technology easier to depend on. We provide practical service and support for personal devices, office systems and essential technology needs.</p>
-          <p>Whether you need a repair, an upgrade or help setting up your equipment, our focus is straightforward: understand the issue, recommend the right solution and get you moving again.</p>
-          <a class="text-link" href="#contact">Talk to our team <span>↗</span></a>
-        </div>
+        <h2 class="reveal">Technology should<br>work <em>for you.</em></h2>
+        <div class="intro-copy reveal delay-1"><p>At Credence, we make technology easier to depend on. We provide practical service and support for personal devices, office systems and essential technology needs.</p><p>Whether you need a repair, an upgrade or help setting up your equipment, our focus is straightforward: understand the issue, recommend the right solution and get you moving again.</p><a class="text-link" href="#contact">Talk to our team <span>↗</span></a></div>
       </div>
+      <div class="stat-strip reveal"><div><strong>01</strong><span>LISTEN FIRST</span></div><div><strong>02</strong><span>FIND THE RIGHT FIX</span></div><div><strong>03</strong><span>KEEP YOU MOVING</span></div></div>
     </section>
 
     <section class="services section-pad" id="services">
-      <div class="section-heading">
-        <div><div class="section-kicker">02 / WHAT WE DO</div><h2>One place for your<br><em>technology needs.</em></h2></div>
-        <p>Practical support across devices, systems and essential technology.</p>
-      </div>
+      <div class="section-heading reveal"><div><div class="section-kicker">02 / WHAT WE DO</div><h2>One place for your<br><em>technology needs.</em></h2></div><p>Practical support across devices, systems and essential technology.</p></div>
       <div class="service-grid">
-        <article class="service-card"><div class="service-number">01</div><div class="service-icon">⌘</div><h3>Laptop Services</h3><p>Diagnosis, troubleshooting, hardware service and software support for laptops.</p><a href="#contact" aria-label="Enquire about laptop services">↗</a></article>
-        <article class="service-card"><div class="service-number">02</div><div class="service-icon">▣</div><h3>Desktop Services</h3><p>Desktop repair, maintenance, upgrades and system setup for home or office.</p><a href="#contact" aria-label="Enquire about desktop services">↗</a></article>
-        <article class="service-card"><div class="service-number">03</div><div class="service-icon">◈</div><h3>Mobile Services</h3><p>Support for mobile-device issues, troubleshooting and service requirements.</p><a href="#contact" aria-label="Enquire about mobile services">↗</a></article>
-        <article class="service-card"><div class="service-number">04</div><div class="service-icon">◎</div><h3>CCTV Solutions</h3><p>CCTV installation, setup, troubleshooting and maintenance support.</p><a href="#contact" aria-label="Enquire about CCTV solutions">↗</a></article>
-        <article class="service-card"><div class="service-number">05</div><div class="service-icon">▤</div><h3>Printer Services</h3><p>Printer setup, connectivity assistance and troubleshooting for common issues.</p><a href="#contact" aria-label="Enquire about printer services">↗</a></article>
-        <article class="service-card"><div class="service-number">06</div><div class="service-icon">⌁</div><h3>IT Components</h3><p>Computer parts, components and accessories to support your setup and upgrades.</p><a href="#contact" aria-label="Enquire about IT components">↗</a></article>
+        <article class="service-card reveal"><div class="service-top"><span>01</span><svg viewBox="0 0 48 48"><rect x="8" y="9" width="32" height="23" rx="3"/><path d="M4 38h40l-4-6H8z"/></svg></div><h3>Laptop Services</h3><p>Diagnosis, troubleshooting, hardware service and software support for laptops.</p><a href="#contact" aria-label="Enquire about laptop services">↗</a></article>
+        <article class="service-card reveal delay-1"><div class="service-top"><span>02</span><svg viewBox="0 0 48 48"><rect x="7" y="8" width="34" height="25" rx="3"/><path d="M18 40h12M24 33v7"/></svg></div><h3>Desktop Services</h3><p>Desktop repair, maintenance, upgrades and system setup for home or office.</p><a href="#contact" aria-label="Enquire about desktop services">↗</a></article>
+        <article class="service-card reveal delay-2"><div class="service-top"><span>03</span><svg viewBox="0 0 48 48"><rect x="15" y="5" width="18" height="38" rx="4"/><path d="M21 10h6M22 37h4"/></svg></div><h3>Mobile Services</h3><p>Support for mobile-device issues, troubleshooting and service requirements.</p><a href="#contact" aria-label="Enquire about mobile services">↗</a></article>
+        <article class="service-card reveal"><div class="service-top"><span>04</span><svg viewBox="0 0 48 48"><path d="M6 18h23l9 7v11H6z"/><circle cx="18" cy="25" r="6"/><path d="M38 25l5-4v12l-5-3"/></svg></div><h3>CCTV Solutions</h3><p>CCTV installation, setup, troubleshooting and maintenance support.</p><a href="#contact" aria-label="Enquire about CCTV solutions">↗</a></article>
+        <article class="service-card reveal delay-1"><div class="service-top"><span>05</span><svg viewBox="0 0 48 48"><path d="M11 17h26v20H11zM15 9h18v8H15z"/><path d="M17 25h14M17 30h10"/></svg></div><h3>Printer Services</h3><p>Printer setup, connectivity assistance and troubleshooting for common issues.</p><a href="#contact" aria-label="Enquire about printer services">↗</a></article>
+        <article class="service-card reveal delay-2"><div class="service-top"><span>06</span><svg viewBox="0 0 48 48"><path d="M8 12h32v24H8z"/><path d="M15 19h18M15 25h18M15 31h10"/></svg></div><h3>IT Components</h3><p>Computer parts, components and accessories to support your setup and upgrades.</p><a href="#contact" aria-label="Enquire about IT components">↗</a></article>
       </div>
     </section>
 
-    <section class="why section-pad" id="why-us">
-      <div class="why-visual">
-        <div class="why-orbit"></div><div class="why-core">C<span>.</span></div>
-        <div class="why-label">DEPENDABLE BY DESIGN</div>
-      </div>
-      <div class="why-content">
-        <div class="section-kicker">03 / THE CREDENCE APPROACH</div>
-        <h2>Clear advice.<br><em>Dependable service.</em></h2>
-        <p class="why-lead">Good technical support starts with listening. We aim to make every service experience clear, considered and useful.</p>
-        <div class="value-row"><span>01</span><div><h3>Understand first</h3><p>We focus on understanding the issue before recommending a solution.</p></div></div>
-        <div class="value-row"><span>02</span><div><h3>Practical solutions</h3><p>We help you identify the service or upgrade that fits your needs.</p></div></div>
-        <div class="value-row"><span>03</span><div><h3>Support that continues</h3><p>Our goal is to help keep your devices and systems working reliably.</p></div></div>
+    <section class="approach section-pad" id="approach">
+      <div class="approach-visual reveal"><div class="approach-grid"></div><div class="approach-orbit orbit-one"></div><div class="approach-orbit orbit-two"></div><div class="approach-emblem">C<span>.</span></div><div class="approach-caption">DEPENDABLE BY DESIGN</div></div>
+      <div class="approach-copy"><div class="section-kicker reveal">03 / THE CREDENCE APPROACH</div><h2 class="reveal">Clear advice.<br><em>Dependable service.</em></h2><p class="approach-lead reveal">Good technical support starts with listening. We aim to make every service experience clear, considered and useful.</p>
+        <div class="value-row reveal"><span>01</span><div><h3>Understand first</h3><p>We focus on understanding the issue before recommending a solution.</p></div></div>
+        <div class="value-row reveal"><span>02</span><div><h3>Practical solutions</h3><p>We help you identify the service or upgrade that fits your needs.</p></div></div>
+        <div class="value-row reveal"><span>03</span><div><h3>Support that continues</h3><p>Our goal is to help keep your devices and systems working reliably.</p></div></div>
       </div>
     </section>
 
     <section class="contact section-pad" id="contact">
-      <div class="contact-top">
-        <div class="section-kicker">04 / GET IN TOUCH</div>
-        <h2>Let's get your<br><em>technology moving.</em></h2>
-        <p>Tell us what you need help with. We'll get back to you to discuss the next step.</p>
-      </div>
+      <div class="contact-heading reveal"><div class="section-kicker">04 / GET IN TOUCH</div><h2>Let's get your<br><em>technology moving.</em></h2><p>Tell us what you need help with. We'll get back to you to discuss the next step.</p></div>
       <div class="contact-layout">
-        <div class="contact-details">
-          <div class="detail-item"><span class="detail-label">VISIT US</span><strong>Pallavaram, Chennai, Tamil Nadu</strong></div>
-          <div class="detail-item"><span class="detail-label">CALL / WHATSAPP</span><strong>Add your business phone number</strong><small>Update this detail before publishing.</small></div>
-          <div class="detail-item"><span class="detail-label">BUSINESS</span><strong>Credence Laptop Service</strong></div>
+        <div class="contact-details reveal">
+          <div class="detail-item"><span>VISIT US</span><strong>Pallavaram, Chennai, Tamil Nadu</strong></div>
+          <a class="detail-item" href="tel:+919042431201"><span>CALL OUR TEAM</span><strong>+91 90424 31201</strong><small>Tap to call</small></a>
+          <a class="detail-item" href="https://wa.me/919080176192" target="_blank" rel="noopener"><span>WHATSAPP</span><strong>+91 90801 76192</strong><small>Chat with us</small></a>
+          <a class="detail-item" href="mailto:credencelaptopservice@gmail.com"><span>EMAIL</span><strong>credencelaptopservice@gmail.com</strong></a>
         </div>
-        <form class="contact-form" name="credence-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <form class="contact-form reveal delay-1" name="credence-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="credence-enquiry">
           <p class="hidden"><label>Do not fill this out: <input name="bot-field"></label></p>
           <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
           <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
-          <label for="service">What do you need help with?</label>
-          <select id="service" name="service" required><option value="" disabled selected>Select a service</option><option>Laptop services</option><option>Desktop services</option><option>Mobile services</option><option>CCTV solutions</option><option>Printer services</option><option>IT components</option><option>Other enquiry</option></select>
+          <label for="service">What do you need help with?</label><select id="service" name="service" required><option value="" disabled selected>Select a service</option><option>Laptop services</option><option>Desktop services</option><option>Mobile services</option><option>CCTV solutions</option><option>Printer services</option><option>IT components</option><option>Other enquiry</option></select>
           <label for="message">A little more detail</label><textarea id="message" name="message" rows="4" placeholder="Describe the issue or service you need"></textarea>
-          <button class="button button-primary form-submit" type="submit">Send enquiry <span>↗</span></button>
-          <small class="form-note">This form is configured for Netlify Forms. Submissions will appear in your Netlify site dashboard after deployment.</small>
+          <button class="button button-primary form-submit" type="submit">Send enquiry <b>↗</b></button><small class="form-note">Your enquiry will be submitted securely through this website.</small>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="footer-brand" href="#home"><img src="assets/credence-logo.jpg" alt="Credence logo"></a>
-    <div class="footer-line"></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> CREDENCE. All rights reserved.</span><span>Expert solutions for today's technology.</span><a href="#home">BACK TO TOP ↑</a></div>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 64 64"><path d="M45 14H27L12 32l15 18h18L30 32z"/><path d="M35 23h-7L19 32l9 9h7l-9-9z"/></svg></span><span class="brand-word">CREDENCE<small>TECHNOLOGY SERVICES</small></span></a>
+    <div class="footer-rule"></div><div class="footer-bottom"><span>© <span id="year"></span> CREDENCE. ALL RIGHTS RESERVED.</span><span>EXPERT SOLUTIONS FOR TODAY'S TECHNOLOGY.</span><a href="#home">BACK TO TOP ↑</a></div>
   </footer>
+  <a class="whatsapp-float" href="https://wa.me/919080176192" target="_blank" rel="noopener" aria-label="Chat with Credence on WhatsApp"><span>✆</span><b>WHATSAPP</b></a>
   <script src="script.js"></script>
 </body>
 </html>
