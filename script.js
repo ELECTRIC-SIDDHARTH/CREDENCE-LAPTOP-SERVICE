@@ -9,3 +9,12 @@ document.querySelectorAll('.camera-carousel').forEach(gallery=>{
   gallery.querySelector('.camera-next')?.addEventListener('click',()=>show(current+1));
   dots.forEach((dot,i)=>dot.addEventListener('click',()=>show(i)));
 });
+
+// Sales catalogue category tabs
+document.querySelectorAll('[data-sales-tab]').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    const selected=tab.dataset.salesTab;
+    document.querySelectorAll('[data-sales-tab]').forEach(button=>{const active=button===tab;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));});
+    document.querySelectorAll('[data-sales-panel]').forEach(panel=>{const active=panel.dataset.salesPanel===selected;panel.hidden=!active;panel.classList.toggle('active',active);});
+  });
+});
