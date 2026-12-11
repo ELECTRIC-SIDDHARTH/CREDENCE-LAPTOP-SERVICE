@@ -14,7 +14,7 @@
   <header class="header">
     <a class="logo logo-image" href="#home" aria-label="Credence Laptop Service home"><img src="assets/credence-logo.png" alt="Credence Laptop Service logo"></a>
     <button class="menu" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#spares">Spares</a><a href="#sales">Sales</a><a href="#location">Location</a><a class="nav-button" href="#contact">Contact us <b>↗</b></a></nav>
+    <nav class="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#spares">Spares</a><a href="#sales">Sales</a><a href="#pc-builder">PC Builder</a><a href="#product-tools">Product Tools</a><a href="#booking">Book Service</a><a href="#location">Location</a><a class="nav-button" href="#contact">Contact us <b>↗</b></a></nav>
   </header>
   <main>
     <section class="hero" id="home">
@@ -41,16 +41,21 @@
     </section>
     <section class="cta-band" id="sales-intro"><div><div class="section-label">NEED A REPAIR OR A NEW SETUP?</div><h2>Looking for the right<br><em>technology support?</em></h2><p>We specialise in sales and service for laptops, desktops, printers, CCTV peripherals and accessories.</p></div><a class="btn light" href="#contact">Contact Us <b>↗</b></a></section>
     <section class="sales-catalog section" id="sales">
-      <div class="section-head reveal"><div><div class="section-label">BRANDS & PRODUCT RANGES</div><h2>Explore our <em>Sales Range</em></h2></div><p>Browse popular computer, laptop and mobile brands with their well-known product families. Ask us about current availability, configurations and pricing.</p></div>
+      <div class="section-head reveal"><div><div class="section-label">BRANDS & PRODUCT RANGES</div><h2>Explore our <em>Sales Range</em></h2></div><p>Browse brands and popular product families across laptops, desktops, mobiles and components. Search the catalogue or enquire about a specific model and configuration.</p></div>
       <div class="sales-visuals reveal">
         <a class="sales-visual" href="#laptop-brands"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=85" alt="Premium laptop computer"><span>LAPTOPS <b>Explore brands ↗</b></span></a>
         <a class="sales-visual" href="#desktop-brands"><img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=1000&q=85" alt="Desktop computer setup"><span>DESKTOPS & ALL-IN-ONES <b>Explore brands ↗</b></span></a>
         <a class="sales-visual" href="#mobile-brands"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=85" alt="Premium smartphones"><span>MOBILES <b>Explore brands ↗</b></span></a>
       </div>
+      <div class="sales-tools reveal">
+        <label class="sales-search-wrap" for="sales-search"><span aria-hidden="true">⌕</span><input id="sales-search" type="search" placeholder="Search a brand or series — e.g. Dell, ThinkPad, iPhone…" autocomplete="off"><button type="button" id="sales-search-clear" aria-label="Clear search">×</button></label>
+        <p class="sales-search-hint" id="sales-search-status" aria-live="polite">Choose a category or search across the catalogue.</p>
+      </div>
       <div class="sales-tabs reveal" role="tablist" aria-label="Product categories">
         <button class="sales-tab active" type="button" data-sales-tab="laptops" role="tab" aria-selected="true">Laptops</button>
         <button class="sales-tab" type="button" data-sales-tab="desktops" role="tab" aria-selected="false">Desktops & All-in-Ones</button>
         <button class="sales-tab" type="button" data-sales-tab="mobiles" role="tab" aria-selected="false">Mobiles</button>
+        <button class="sales-tab" type="button" data-sales-tab="components" role="tab" aria-selected="false">Components</button>
       </div>
       <div class="sales-panel active" data-sales-panel="laptops" id="laptop-brands">
         <div class="sales-panel-head"><h3>Laptop brands & popular series</h3><p>From everyday notebooks to business, creator and performance models.</p></div>
@@ -102,8 +107,49 @@
           <article class="brand-model"><b>OTHERS</b><span>Infinix · Tecno · itel · Lava · ASUS · Sony · HMD and more</span></article>
         </div>
       </div>
+      <div class="sales-panel" data-sales-panel="components" id="component-brands" hidden>
+        <div class="sales-panel-head"><h3>Computer components & accessories</h3><p>Popular component makers and product families customers can ask us about.</p></div>
+        <div class="brand-model-grid">
+          <article class="brand-model"><b>INTEL</b><span>Core processors · Core Ultra · Pentium / Celeron (legacy)</span></article>
+          <article class="brand-model"><b>AMD</b><span>Ryzen desktop processors · Ryzen APUs · Radeon graphics</span></article>
+          <article class="brand-model"><b>NVIDIA</b><span>GeForce RTX · GeForce GTX · workstation graphics</span></article>
+          <article class="brand-model"><b>ASUS</b><span>ROG · TUF · PRIME motherboards and graphics cards</span></article>
+          <article class="brand-model"><b>MSI</b><span>PRO · MAG · MPG · MEG motherboards and graphics cards</span></article>
+          <article class="brand-model"><b>GIGABYTE</b><span>AORUS · GAMING · UD motherboards and graphics cards</span></article>
+          <article class="brand-model"><b>CORSAIR</b><span>Vengeance memory · SSDs · cases · cooling · power supplies</span></article>
+          <article class="brand-model"><b>KINGSTON</b><span>FURY memory · NV-series SSDs · storage</span></article>
+          <article class="brand-model"><b>CRUCIAL</b><span>DDR memory · SATA SSDs · NVMe SSDs</span></article>
+          <article class="brand-model"><b>SAMSUNG</b><span>Internal SSDs · portable SSDs · memory</span></article>
+          <article class="brand-model"><b>WD / SEAGATE</b><span>Internal HDDs · external drives · NAS storage</span></article>
+          <article class="brand-model"><b>COOLER MASTER</b><span>Cabinets · CPU coolers · fans · power supplies</span></article>
+        </div>
+      </div>
       <div class="sales-enquiry"><div><strong>Looking for a particular brand or model?</strong><span>Tell us the model name and preferred configuration. We'll help check availability.</span></div><a class="btn primary" href="https://wa.me/919080176192?text=Hello%20Credence%2C%20I%20am%20looking%20for%20a%20computer%2C%20laptop%20or%20mobile%20model." target="_blank" rel="noopener">Enquire on WhatsApp <b>↗</b></a></div>
       <p class="sales-disclaimer">Brand names and series are shown for customer reference. Product range, model names, stock and availability vary by supplier and change over time. Please contact Credence to confirm current availability. Brand names belong to their respective owners.</p>
+    </section>
+    <section class="pc-builder section" id="pc-builder">
+      <div class="section-head reveal"><div><div class="section-label">BUILD YOUR SETUP</div><h2>Custom PC <em>Builder</em></h2></div><p>Choose the components you're interested in and send your preferred configuration to Credence for a quotation.</p></div>
+      <div class="builder-layout reveal">
+        <div class="builder-form" id="pc-build-form">
+          <div class="builder-intro"><span class="builder-icon">⌘</span><div><h3>Configure your PC</h3><p>Choose a starting point for your custom desktop.</p></div></div>
+          <div class="builder-fields">
+            <label>Primary use<select name="use"><option>Gaming</option><option>Office & study</option><option>Content creation</option><option>Programming & development</option><option>Professional workstation</option><option>Everyday home use</option></select></label>
+            <label>Processor preference<select name="cpu"><option>Not sure — recommend one</option><option>Intel Core i3</option><option>Intel Core i5</option><option>Intel Core i7</option><option>Intel Core i9</option><option>AMD Ryzen 5</option><option>AMD Ryzen 7</option><option>AMD Ryzen 9</option></select></label>
+            <label>Graphics preference<select name="gpu"><option>Not sure — recommend one</option><option>Integrated graphics</option><option>NVIDIA GeForce RTX entry-level</option><option>NVIDIA GeForce RTX mid-range</option><option>NVIDIA GeForce RTX high-performance</option><option>AMD Radeon graphics</option></select></label>
+            <label>Memory (RAM)<select name="ram"><option>16 GB</option><option>32 GB</option><option>64 GB</option><option>128 GB</option><option>Recommend for my use</option></select></label>
+            <label>Storage<select name="storage"><option>512 GB SSD</option><option>1 TB SSD</option><option>2 TB SSD</option><option>SSD + HDD combination</option><option>Recommend for my use</option></select></label>
+            <label>Budget range<select name="budget"><option>Under ₹40,000</option><option>₹40,000 – ₹60,000</option><option>₹60,000 – ₹90,000</option><option>₹90,000 – ₹1,50,000</option><option>₹1,50,000 and above</option><option>Need guidance</option></select></label>
+            <label>Motherboard preference<select name="motherboard"><option>Recommend a compatible board</option><option>Intel-compatible motherboard</option><option>AMD-compatible motherboard</option><option>Already have a motherboard</option></select></label>
+            <label>Power supply<select name="psu"><option>Recommend suitable PSU</option><option>550W range</option><option>650W range</option><option>750W range</option><option>850W or higher</option><option>Already have a PSU</option></select></label>
+            <label>Cooling preference<select name="cooling"><option>Recommend suitable cooling</option><option>Air cooling</option><option>Liquid cooling</option><option>Already have cooling</option></select></label>
+            <label>Cabinet preference<select name="case"><option>Recommend a compatible cabinet</option><option>Compact / Mini-ITX</option><option>Micro-ATX</option><option>Mid-tower ATX</option><option>Full tower</option><option>Already have a cabinet</option></select></label>
+          </div>
+          <label class="builder-notes">Additional requirements<textarea name="notes" rows="3" placeholder="Example: Wi-Fi, monitor, keyboard and mouse, RGB cabinet, preferred brands…"></textarea></label>
+          <button class="btn primary builder-submit" id="pc-build-send" type="button">Send configuration on WhatsApp <b>↗</b></button>
+          <p class="builder-note">This is a configuration enquiry, not an instant purchase. Our team will confirm component compatibility, current availability and final pricing before proceeding.</p>
+        </div>
+        <aside class="builder-summary"><div class="summary-label">YOUR BUILD SUMMARY</div><h3>PC configuration</h3><div id="pc-build-summary" aria-live="polite"></div><div class="summary-foot"><span>Prepared for</span><strong>CREDENCE LAPTOP SERVICE</strong><small>Pallavaram · Chennai</small></div></aside>
+      </div>
     </section>
     <section class="services section" id="services">
       <div class="section-head reveal"><div><div class="section-label">WHAT WE DO</div><h2>Our <em>Services</em></h2></div><p>Specialised support for your devices, systems and everyday technology.</p></div>
@@ -128,6 +174,44 @@
         <article class="service-card reveal"><div class="service-photo"><img src="https://postimg.easyarticlemarketing.com/illustrations/16ad67ab-0309-4c3a-abdf-657c9b545a0d/meeting-the-recommended-pc-specs-ensures-smooth-combat-and-seamless-open-world-streaming-in-wuthering-waves.jpg" alt="Premium PC components including graphics card, motherboard, RAM and cooling" loading="lazy"><span class="photo-tag">SPARES & COMPONENTS</span></div><span class="number">07 / SPARES & COMPONENTS</span><h3>Spares & Components</h3><p>Performance parts and accessories for custom PC setups.</p><ul><li>Graphics cards, RAM and SSDs</li><li>Motherboards and processors</li><li>RGB fans, cabinets and cooling</li><li>Keyboards, mice and headsets</li></ul><a href="#contact">Enquire now <b>↗</b></a></article>
       </div>
     </section>
+
+    <section class="product-tools section" id="product-tools">
+      <div class="section-head reveal"><div><div class="section-label">FIND THE RIGHT DEVICE</div><h2>Product <em>Finder & Requests</em></h2></div><p>Tell us what you are looking for, your preferred condition and budget. Our team can check supplier availability and get back to you.</p></div>
+      <div class="tools-grid">
+        <form class="lead-form reveal" name="product-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="product-request"><p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
+          <h3>Request a product</h3><p class="form-caption">Laptop, desktop, all-in-one, mobile, printer or component.</p>
+          <div class="form-fields"><label>Product category<select name="category" required><option value="">Choose category</option><option>Laptop</option><option>Desktop PC</option><option>All-in-One Desktop</option><option>Mobile</option><option>Printer</option><option>CCTV</option><option>PC component / spare</option><option>Accessory</option></select></label>
+          <label>Preferred condition<select name="condition" required><option>New</option><option>Refurbished</option><option>Either — recommend one</option></select></label>
+          <label>Brand <input name="brand" placeholder="e.g. Dell, HP, Lenovo, Apple"></label><label>Model / specifications <input name="model" placeholder="Model name or requirements"></label>
+          <label>Approximate budget <input name="budget" placeholder="e.g. ₹45,000"></label><label>Your name <input name="customer-name" required placeholder="Your name"></label>
+          <label>Phone / WhatsApp <input name="phone" required type="tel" placeholder="Your contact number"></label></div>
+          <button class="btn primary" type="submit">Submit product request ↗</button><p class="form-caption">Submitting a request does not reserve a product or confirm stock or price.</p>
+        </form>
+        <div class="offer-panel reveal delay"><div class="section-label">CREDENCE SALES DESK</div><h3>Looking for a good deal?</h3><p>Ask us about current supplier offers, available refurbished systems, upgrade bundles and custom PC quotations.</p><div class="offer-points"><span>✓ New & refurbished enquiries</span><span>✓ Brand and model sourcing</span><span>✓ Custom configuration guidance</span></div><a class="btn light" target="_blank" rel="noopener" href="https://wa.me/919080176192?text=Hello%20Credence%2C%20please%20share%20your%20current%20offers%20and%20available%20new%20or%20refurbished%20products.">Ask about current offers ↗</a><small>Offers, prices and availability are confirmed individually. No fixed discount is advertised here.</small></div>
+      </div>
+      <div class="compare-box reveal" id="compare">
+        <div><div class="section-label">SIDE-BY-SIDE</div><h3>Product comparison</h3><p>Enter two models you are considering. Add the specifications from their product pages or brochures to compare them in one place.</p></div>
+        <div class="compare-columns"><label>Product A<input id="compare-a-name" placeholder="Brand and model"></label><label>Product B<input id="compare-b-name" placeholder="Brand and model"></label>
+          <label>Processor / chipset A<input id="compare-a-cpu" placeholder="Processor"></label><label>Processor / chipset B<input id="compare-b-cpu" placeholder="Processor"></label>
+          <label>RAM / memory A<input id="compare-a-ram" placeholder="e.g. 16 GB"></label><label>RAM / memory B<input id="compare-b-ram" placeholder="e.g. 8 GB"></label>
+          <label>Storage A<input id="compare-a-storage" placeholder="e.g. 512 GB SSD"></label><label>Storage B<input id="compare-b-storage" placeholder="e.g. 1 TB SSD"></label>
+          <label>Display / key feature A<input id="compare-a-feature" placeholder="Display or key feature"></label><label>Display / key feature B<input id="compare-b-feature" placeholder="Display or key feature"></label>
+          <label>Price A<input id="compare-a-price" placeholder="Quoted price"></label><label>Price B<input id="compare-b-price" placeholder="Quoted price"></label></div>
+        <div class="compare-actions"><button type="button" class="btn primary" id="compare-show">Compare products</button><button type="button" class="btn secondary" id="compare-whatsapp">Ask Credence for advice ↗</button></div><div id="compare-result" class="compare-result" aria-live="polite"></div>
+      </div>
+    </section>
+    <section class="booking section" id="booking">
+      <div class="section-head reveal"><div><div class="section-label">REPAIR & TECHNICAL SUPPORT</div><h2>Book a <em>Service Request</em></h2></div><p>Share your device details and preferred visit date. Credence will contact you to confirm the appointment.</p></div>
+      <form class="lead-form booking-form reveal" name="service-booking" method="POST" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="service-booking"><p class="hidden-field"><label>Leave this empty <input name="bot-field"></label></p>
+        <div class="form-fields"><label>Your name<input name="customer-name" required placeholder="Full name"></label><label>Phone / WhatsApp<input name="phone" type="tel" required placeholder="Contact number"></label><label>Device type<select name="device" required><option value="">Select device</option><option>Laptop</option><option>Desktop PC</option><option>All-in-One</option><option>Printer</option><option>CCTV system</option><option>Mobile</option><option>Other</option></select></label><label>Brand / model<input name="brand-model" placeholder="e.g. HP Pavilion 15"></label><label>Service required<select name="service" required><option value="">Choose service</option><option>Diagnosis / repair</option><option>Hardware upgrade</option><option>Software support</option><option>Data transfer / setup</option><option>CCTV installation / service</option><option>Printer service</option><option>Other</option></select></label><label>Preferred date<input name="preferred-date" type="date"></label></div>
+        <label class="full-label">Describe the issue<textarea name="issue" rows="4" placeholder="Tell us what happened and any symptoms you noticed."></textarea></label><button class="btn primary" type="submit">Send service request ↗</button><p class="form-caption">This is a request only. Your appointment is confirmed after Credence contacts you.</p>
+      </form>
+    </section>
+    <section class="reviews section" id="reviews"><div class="section-head reveal"><div><div class="section-label">CUSTOMER FEEDBACK</div><h2>Experiences that <em>matter.</em></h2></div><p>We value every customer's feedback. Reviews shown here should be genuine and shared with permission.</p></div>
+      <div class="review-empty reveal"><div class="review-stars">★★★★★</div><h3>Your experience could be featured here.</h3><p>Have you used Credence Laptop Service? Share honest feedback about the service you received.</p><a class="btn primary" href="mailto:credencelaptopservice@gmail.com?subject=Credence%20Customer%20Feedback">Share your feedback ↗</a><a class="review-fb" href="https://www.facebook.com/credencelaptopservice/" target="_blank" rel="noopener">Visit our Facebook page</a></div>
+    </section>
+
     <section class="location section" id="location"><div class="location-box reveal">
       <div class="location-copy"><div class="section-label">VISIT CREDENCE</div><h2>Local support.<br><em>Right here in Chennai.</em></h2><p><strong>Pallavaram, Chennai</strong><br>Tamil Nadu, India</p><a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Credence+Laptop+Service+Pallavaram+Chennai" target="_blank" rel="noopener">Get directions <b>↗</b></a></div>
       <a class="location-map" href="https://www.google.com/maps/search/?api=1&query=Credence+Laptop+Service+Pallavaram+Chennai" target="_blank" rel="noopener" aria-label="Open Credence Laptop Service location in Google Maps">
